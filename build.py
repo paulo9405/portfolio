@@ -27,6 +27,7 @@ DIST = ROOT / "dist"
 
 BASE_URL = "https://portfolio.paulodev.net"
 OG_IMAGE  = f"{BASE_URL}/assets/img/og-image.png"
+SITEMAP_LASTMOD = "2026-11-27"
 
 
 def load_content() -> dict:
@@ -67,6 +68,11 @@ def home_ctx(lang: str, data: dict, canonical: str, hreflang_pt: str, hreflang_e
         "cases": data["cases"],
         "about": data["about"],
         "contact": data["contact"],
+        "cv": [
+            {"label": option["label"], "url": f"/assets/cv/{option['filename']}"}
+            for option in data["cv"]
+            if (ASSETS_SRC / "cv" / option["filename"]).is_file()
+        ],
         "og_image": OG_IMAGE,
     }
 
@@ -116,8 +122,8 @@ def build_cases(env: Environment, cases: list[dict]):
                 "hreflang_pt": hreflang_pt,
                 "hreflang_en": hreflang_en,
                 "root_url": "/en/" if is_en else "/",
-                "pt_url": "/",
-                "en_url": "/en/",
+                "pt_url": f"/casos/{pt_slug}.html",
+                "en_url": f"/en/cases/{en_slug}.html",
                 "case": case,
                 "og_image": OG_IMAGE,
             }
@@ -152,7 +158,6 @@ def generate_robots():
 
 
 def generate_sitemap(cases: list[dict]):
-    today = "2026-07-29"
     urls = [
         (f"{BASE_URL}/",    "1.0"),
         (f"{BASE_URL}/en/", "1.0"),
@@ -169,7 +174,7 @@ def generate_sitemap(cases: list[dict]):
         lines += [
             "  <url>",
             f"    <loc>{loc}</loc>",
-            f"    <lastmod>{today}</lastmod>",
+            f"    <lastmod>{SITEMAP_LASTMOD}</lastmod>",
             f"    <changefreq>monthly</changefreq>",
             f"    <priority>{priority}</priority>",
             "  </url>",

@@ -1,18 +1,19 @@
 {
   "pt": {
     "meta": {
-      "title": "Paulo Souza — Desenvolvedor Backend Python",
-      "description": "Portfólio de Paulo Souza, Backend Python. Três sistemas em produção, SaaS multi-tenant com cliente pagante, CI/CD e infraestrutura AWS."
+      "title": "Paulo Souza — E-commerce Operations & Technology",
+      "description": "Paulo Souza atua em operações de e-commerce e marketplaces com ERP Bling, integrações, dados e automação. Experiência em desenvolvimento com Python e APIs."
     },
     "hero": {
       "name": "Paulo Souza",
-      "role": "Desenvolvedor Backend Python",
-      "tagline": "Construí e mantenho sozinho três sistemas em produção, incluindo um SaaS multi-tenant com cliente pagante. Da modelagem de dados ao deploy, com testes, CI/CD e infraestrutura na AWS.",
+      "role": "E-commerce Operations & Technology",
+      "specialties": "Marketplaces · ERP Bling · Integrações · Automação",
+      "tagline": "Atuo em operações de e-commerce e marketplaces, integrando ERP, catálogo, estoque, pedidos, fiscal, preços e dados. Uso Python, APIs e automação para resolver problemas da operação.",
       "status_label": "DISPONÍVEL",
       "proof_chips": [
-        "SaaS em produção com cliente pagante",
-        "Infraestrutura AWS montada na mão",
-        "CI/CD com gate de testes"
+        "≈ R$ 82,4 mil na nova operação multicanal em cerca de dois meses",
+        "Mercado Livre · Shopee · TikTok Shop · Nuvemshop · Bling",
+        "Python · APIs · Dados · Automação"
       ],
       "cta_cv": "Baixar CV",
       "cta_github": "GitHub",
@@ -23,43 +24,54 @@
       "heading": "STACK",
       "groups": [
         {
-          "label": "Linguagens & Frameworks",
-          "items": ["Python", "Django", "Django REST Framework", "FastAPI", "JavaScript", "HTML", "CSS", "Bootstrap"]
+          "label": "Marketplaces & E-commerce",
+          "items": ["Mercado Livre", "Shopee", "TikTok Shop", "Nuvemshop", "Catálogo", "Anúncios", "Promoções", "Pedidos", "Logística", "Desempenho"]
         },
         {
-          "label": "Banco de Dados",
-          "items": ["PostgreSQL", "SQL", "SQLite", "Neon"]
+          "label": "ERP & Operações",
+          "items": ["Bling", "Integrações", "SKU / EAN", "Atributos", "Estoque", "NF-e", "SEFAZ", "XML", "Etiquetas", "Padronização de processos"]
         },
         {
-          "label": "Infra & DevOps",
-          "items": ["AWS (EC2, RDS, S3, IAM, Security Groups)", "Docker", "Linux", "Nginx", "Gunicorn", "Cloudflare", "Git", "GitHub Actions", "pytest", "Ruff", "rclone"]
+          "label": "Comercial & Dados",
+          "items": ["Precificação", "Custos", "Margem", "Estoque", "Promoções", "Indicadores", "Análise de desempenho", "Tomada de decisão"]
         },
         {
-          "label": "Conceitos",
-          "items": ["APIs REST", "Autenticação JWT", "SaaS Multi-Tenant", "PWA", "RAG / Embeddings", "CI/CD", "Web Scraping assíncrono"]
+          "label": "Tecnologia & Automação",
+          "items": ["Python", "Django", "FastAPI", "APIs REST", "SQL / PostgreSQL", "Playwright", "Docker", "AWS", "Git / GitHub Actions", "OCR / Tesseract", "Ferramentas de IA"]
         }
       ]
     },
     "cases": [
+      {
+        "slug": "ecommerce-marketplaces",
+        "name": "Bárbara Perfumes & Importados — Operações de E-commerce & Marketplaces",
+        "status": "ATUAÇÃO ATUAL",
+        "status_type": "on",
+        "tagline": "Estruturação e gestão de uma operação multicanal com o Bling como ERP mestre.",
+        "metric": "≈ R$ 82,4 mil",
+        "metric_label": "em vendas da nova operação em cerca de dois meses",
+        "problem_solved": "Após a suspensão do principal canal, participei da reorganização da operação em quatro canais de venda.",
+        "stack_chips": ["ERP Bling", "Mercado Livre", "Shopee", "TikTok Shop", "Nuvemshop"]
+      },
       {
         "slug": "barber-cashflow",
         "name": "Barber Cashflow",
         "status": "EM PRODUÇÃO",
         "status_type": "on",
         "tagline": "SaaS multi-tenant que leva agendamento, venda, comissão, estoque e caixa de uma barbearia real à produção.",
-        "metric": "+R$ 245 mil transacionados",
-        "metric_label": "volume transacionado pelo sistema em ~8 meses",
+        "metric": "R$ 390.680 movimentados",
+        "metric_label": "8.965 vendas registradas pelo sistema · nov/2025 a nov/2026",
         "problem_solved": "N+1 na listagem de vendas: 20 vendas geravam 61 queries. Corrigido com select_related + prefetch_related.",
         "stack_chips": ["Django", "DRF", "PostgreSQL", "Docker", "PWA"]
       },
       {
         "slug": "gestao-acai",
-        "name": "Gestão de Açaí",
+        "name": "Sistema de Gestão de Açaí",
         "status": "EM PRODUÇÃO",
         "status_type": "on",
         "tagline": "Gestão operacional e financeira em uso diário por funcionários de um estabelecimento real da família.",
-        "metric": "~1h → ~10min",
-        "metric_label": "fechamento de caixa diário",
+        "metric": "≈ 60 min → 10 min",
+        "metric_label": "fechamento diário · 4.146 pedidos · R$ 164.568,50 registrados",
         "problem_solved": "Deploy direto sem testes: montei CI/CD com gate de 80% e backup diário automatizado para Google Drive.",
         "stack_chips": ["Django", "PostgreSQL", "GitHub Actions", "pytest", "Ruff"]
       },
@@ -68,9 +80,9 @@
         "name": "Nícia Track",
         "status": "EM PRODUÇÃO",
         "status_type": "on",
-        "tagline": "Plataforma de estudos construída do domínio à infraestrutura AWS: do DNS ao banco.",
-        "metric": "800 questões / 13 disciplinas",
-        "metric_label": "conteúdo curado do edital à questão",
+        "tagline": "Plataforma de estudos para concurso público em produção, com infraestrutura AWS que administro.",
+        "metric": "Aprovação em concurso público",
+        "metric_label": "Utilizada na preparação de candidata aprovada · 98 capítulos · ≈ 800 questões",
         "problem_solved": "Mídia perdida a cada redeploy no PaaS gratuito. Migrei para AWS com RDS + S3 + django-storages.",
         "stack_chips": ["Django", "PostgreSQL", "AWS", "Docker", "Nginx"]
       },
@@ -89,9 +101,9 @@
     "about": {
       "heading": "Sobre",
       "paragraphs": [
-        "Autodidata. Tenho três sistemas em produção que construí e mantenho sozinho, do problema ao deploy, com testes, CI/CD e infraestrutura real.",
-        "Entre 2022 e 2026 morei na Irlanda, onde trabalhei como supervisor operacional em uma rede de conveniência por três anos e cursei dois anos do BSc em Ciência da Computação. O inglês veio de imersão. O domínio de negócio veio de operação real: caixa, estoque, comissão, fechamento diário. É por isso que os sistemas que construo são de gestão operacional e financeira. Eu já fui o usuário desse tipo de software.",
-        "Procuro vaga em produto onde o software seja o negócio: equipe com prática estabelecida de revisão de código e base de código com histórico para aprender."
+        "Minha trajetória combina operação e tecnologia. Hoje atuo em uma operação multicanal de e-commerce, conectando o ERP às rotinas de catálogo, estoque, pedidos, fiscal e precificação. Uso dados da operação para apoiar decisões de margem, estoque e canal.",
+        "Morei quatro anos na Irlanda em vivência profissional e acadêmica. Trabalhei no SPAR — Irlanda de setembro de 2022 a fevereiro de 2026, cerca de três anos e meio, com experiência em supervisão de varejo, liderança de equipe, estoque e fechamento de caixa. Sou fluente em inglês.",
+        "Sou formado em Análise e Desenvolvimento de Sistemas e cursei dois anos do BSc em Ciência da Computação na Irlanda. Desenvolvi sistemas de gestão usados em produção e aplico essa experiência para integrar processos, automatizar rotinas e medir resultados."
       ]
     },
     "contact": {
@@ -105,25 +117,34 @@
       "github_url": "https://github.com/paulo9405",
       "github_handle": "paulo9405",
       "linkedin_url": "https://linkedin.com/in/paulogomesdev",
-      "linkedin_handle": "paulogomesdev",
-      "cv_url": "/assets/cv/PauloSouza-CV-2026-PT.pdf",
-      "cv_label": "Download CV (Português)"
-    }
+      "linkedin_handle": "paulogomesdev"
+    },
+    "cv": [
+      {
+        "label": "Currículo — E-commerce & Marketplaces",
+        "filename": "Paulo_Souza_CV_Ecommerce_2026_FINAL_DIAGRAMADO.pdf"
+      },
+      {
+        "label": "Currículo — Desenvolvimento de Software",
+        "filename": "PauloSouza-CV-2026-PT.pdf"
+      }
+    ]
   },
   "en": {
     "meta": {
-      "title": "Paulo Souza — Backend Python Developer",
-      "description": "Portfolio of Paulo Souza, Backend Python Developer. Three systems in production, multi-tenant SaaS with a paying client, CI/CD and AWS infrastructure."
+      "title": "Paulo Souza — E-commerce Operations & Technology",
+      "description": "Paulo Souza works in e-commerce and marketplace operations with Bling ERP, channel integrations, data and automation, backed by Python and API development experience."
     },
     "hero": {
       "name": "Paulo Souza",
-      "role": "Backend Python Developer",
-      "tagline": "I built and maintain three production systems on my own, including a multi-tenant SaaS with a paying client. From data modelling to deployment, with tests, CI/CD and AWS infrastructure.",
+      "role": "E-commerce Operations & Technology",
+      "specialties": "Marketplaces · Bling ERP · Channel Integrations · Automation",
+      "tagline": "I work in e-commerce and marketplace operations, connecting ERP, catalog, inventory, orders, invoicing, pricing and data. I use Python, APIs and automation to solve operational problems.",
       "status_label": "AVAILABLE",
       "proof_chips": [
-        "SaaS in production with a paying client",
-        "AWS infrastructure built from scratch",
-        "CI/CD with test coverage gate"
+        "≈ R$82.4K in sales across the new multichannel operation in about two months",
+        "Mercado Livre · Shopee · TikTok Shop · Nuvemshop · Bling",
+        "Python · APIs · Data · Automation"
       ],
       "cta_cv": "Download CV",
       "cta_github": "GitHub",
@@ -134,43 +155,54 @@
       "heading": "STACK",
       "groups": [
         {
-          "label": "Languages & Frameworks",
-          "items": ["Python", "Django", "Django REST Framework", "FastAPI", "JavaScript", "HTML", "CSS", "Bootstrap"]
+          "label": "Marketplaces & E-commerce",
+          "items": ["Mercado Livre", "Shopee", "TikTok Shop", "Nuvemshop", "Catalog", "Listings", "Promotions", "Orders", "Logistics", "Performance"]
         },
         {
-          "label": "Databases",
-          "items": ["PostgreSQL", "SQL", "SQLite", "Neon"]
+          "label": "ERP & Operations",
+          "items": ["Bling", "Channel Integrations", "SKU / EAN", "Attributes", "Inventory", "NF-e", "SEFAZ", "XML", "Shipping Labels", "Process Standardization"]
         },
         {
-          "label": "Infrastructure & DevOps",
-          "items": ["AWS (EC2, RDS, S3, IAM, Security Groups)", "Docker", "Linux", "Nginx", "Gunicorn", "Cloudflare", "Git", "GitHub Actions", "pytest", "Ruff", "rclone"]
+          "label": "Commercial & Data",
+          "items": ["Pricing", "Costs", "Margins", "Inventory", "Promotions", "KPIs", "Performance Analysis", "Decision-Making"]
         },
         {
-          "label": "Concepts",
-          "items": ["REST APIs", "JWT Authentication", "Multi-Tenant SaaS", "PWA", "RAG / Embeddings", "CI/CD", "Async Web Scraping"]
+          "label": "Technology & Automation",
+          "items": ["Python", "Django", "FastAPI", "REST APIs", "SQL / PostgreSQL", "Playwright", "Docker", "AWS", "Git / GitHub Actions", "OCR / Tesseract", "AI Tools"]
         }
       ]
     },
     "cases": [
+      {
+        "slug": "ecommerce-marketplaces",
+        "name": "Bárbara Perfumes & Importados — E-commerce & Marketplace Operations",
+        "status": "CURRENT ENGAGEMENT",
+        "status_type": "on",
+        "tagline": "Setting up and running a multichannel operation with Bling as the central ERP.",
+        "metric": "≈ R$82.4K",
+        "metric_label": "in sales across the new operation in about two months",
+        "problem_solved": "After the main sales channel was suspended, I helped reorganize the operation across four sales channels.",
+        "stack_chips": ["Bling ERP", "Mercado Livre", "Shopee", "TikTok Shop", "Nuvemshop"]
+      },
       {
         "slug": "barber-cashflow",
         "name": "Barber Cashflow",
         "status": "IN PRODUCTION",
         "status_type": "on",
         "tagline": "Multi-tenant SaaS that brings scheduling, sales, commissions, inventory and cash flow of a real barbershop into production.",
-        "metric": "R$245K in transaction volume",
-        "metric_label": "processed by the system in ~8 months",
+        "metric": "R$390,680 in transactions",
+        "metric_label": "8,965 sales recorded by the system · Nov 2025 to Nov 2026",
         "problem_solved": "N+1 on sales listing: 20 sales triggered 61 queries. Fixed with select_related + prefetch_related.",
         "stack_chips": ["Django", "DRF", "PostgreSQL", "Docker", "PWA"]
       },
       {
         "slug": "acai-management",
-        "name": "Açaí Management",
+        "name": "Açaí Management System",
         "status": "IN PRODUCTION",
         "status_type": "on",
         "tagline": "Operational and financial management system used daily by staff at a real family business.",
-        "metric": "~1h → ~10min",
-        "metric_label": "daily cash closing",
+        "metric": "≈ 60 min → 10 min",
+        "metric_label": "daily cash closing · 4,146 orders · R$164,568.50 recorded",
         "problem_solved": "Direct push-to-deploy without tests: I built CI/CD with 80% coverage gate and automated daily backup to Google Drive.",
         "stack_chips": ["Django", "PostgreSQL", "GitHub Actions", "pytest", "Ruff"]
       },
@@ -179,9 +211,9 @@
         "name": "Nícia Track",
         "status": "IN PRODUCTION",
         "status_type": "on",
-        "tagline": "Study platform built end-to-end: from domain knowledge to AWS infrastructure, from DNS to the database.",
-        "metric": "800 questions / 13 subjects",
-        "metric_label": "curated from the exam syllabus",
+        "tagline": "A public-service exam study platform running on AWS infrastructure I manage.",
+        "metric": "Public-service exam passed",
+        "metric_label": "Used by a successful candidate to prepare · 98 chapters · ≈ 800 questions",
         "problem_solved": "Media files lost on every PaaS redeploy. Migrated to AWS with RDS + S3 + django-storages.",
         "stack_chips": ["Django", "PostgreSQL", "AWS", "Docker", "Nginx"]
       },
@@ -200,9 +232,9 @@
     "about": {
       "heading": "About",
       "paragraphs": [
-        "Self-taught. I built and maintain three production systems on my own, from problem to deployment, with tests, CI/CD and real infrastructure.",
-        "Between 2022 and 2026 I lived in Ireland, working as an operational supervisor at a convenience store chain for three years and studying two years of a BSc in Computer Science. My English came from immersion. My business domain knowledge came from real operations: till management, inventory, commissions, daily closing. That is why the systems I build are operational and financial management tools; I have been the user of this kind of software.",
-        "I am looking for a product role where software is the business: a team with an established code review practice and a codebase with history to learn from."
+        "My career brings together operations and technology. I now work in multichannel e-commerce, connecting the ERP to catalog, inventory, order, invoicing and pricing workflows. I use operational data to inform margin, inventory and channel decisions.",
+        "I lived in Ireland for four years, working and studying there. I worked at SPAR — Ireland from September 2022 to February 2026, about three and a half years, with experience in retail supervision, team leadership, stock control and daily cash reconciliation. I am fluent in English.",
+        "I hold a degree in Systems Analysis and Development and completed two years of a BSc in Computer Science in Ireland. I have built management systems used in production, and I draw on that experience to integrate processes, automate routine work and measure outcomes."
       ]
     },
     "contact": {
@@ -216,9 +248,17 @@
       "github_url": "https://github.com/paulo9405",
       "github_handle": "paulo9405",
       "linkedin_url": "https://linkedin.com/in/paulogomesdev",
-      "linkedin_handle": "paulogomesdev",
-      "cv_url": "/assets/cv/PauloSouza-CV-2026-EN.pdf",
-      "cv_label": "Download CV (English)"
-    }
+      "linkedin_handle": "paulogomesdev"
+    },
+    "cv": [
+      {
+        "label": "CV — E-commerce & Marketplaces",
+        "filename": "Paulo_Souza_CV_Ecommerce_EN.pdf"
+      },
+      {
+        "label": "CV — Software Development",
+        "filename": "PauloSouza-CV-2026-EN.pdf"
+      }
+    ]
   }
 }

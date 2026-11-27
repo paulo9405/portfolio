@@ -4,11 +4,11 @@
     "name": "Barber Cashflow",
     "status": "EM PRODUÇÃO",
     "status_type": "on",
-    "period": "Novembro 2025 – Atual (ref. 29/07/2026, ~8 meses)",
+    "period": "Novembro de 2025 – Atual",
     "role": "Produto próprio: desenvolvido, implantado e mantido integralmente por Paulo.",
     "meta": {
       "title": "Barber Cashflow — Paulo Souza",
-      "description": "SaaS multi-tenant para barbearias: +R$ 245 mil transacionados, ~7.000 vendas, isolamento multi-tenant com testes, N+1 corrigido em produção."
+      "description": "SaaS multi-tenant para barbearias. O sistema movimentou R$ 390.680 em 8.965 vendas registradas de novembro de 2025 a novembro de 2026."
     },
     "links": [
       {
@@ -19,14 +19,14 @@
     ],
     "metrics": [
       {
-        "value": "+R$ 245 mil",
-        "label": "volume transacionado pelo sistema",
-        "ref": "25/11/2025 – 29/07/2026 · ~8 meses"
+        "value": "R$ 390.680",
+        "label": "movimentados pelo sistema",
+        "ref": "nov/2025 a nov/2026"
       },
       {
-        "value": "~7.000",
-        "label": "vendas registradas no período",
-        "ref": ""
+        "value": "8.965",
+        "label": "vendas registradas",
+        "ref": "nov/2025 a nov/2026"
       },
       {
         "value": "5",
@@ -188,8 +188,8 @@
     "result": {
       "heading": "Resultado",
       "paragraphs": [
-        "+R$ 245 mil em volume transacionado pelo sistema entre 25/11/2025 e 29/07/2026 (~8 meses), com ~7.000 vendas registradas e 5 barbeiros operando diariamente. Recorte por forma de pagamento: PIX R$ 143.335 · Cartão R$ 72.210 · Dinheiro R$ 30.150.",
-        "Nenhum incidente de isolamento em 8 meses com o tenant em produção. O acesso cross-tenant é coberto por testes que tentam ativamente ler dados de outro tenant e verificam o retorno 404. Suíte de +4.000 linhas de testes automatizados cobrindo isolamento multi-tenant, atomicidade de operações financeiras, soft delete e a interface RAG."
+        "De novembro de 2025 a novembro de 2026, o sistema registrou 8.965 vendas e movimentou R$ 390.680.",
+        "Nenhum incidente de isolamento nos primeiros oito meses com o tenant em produção. O acesso cross-tenant é coberto por testes que tentam ativamente ler dados de outro tenant e verificam o retorno 404. Suíte de +4.000 linhas de testes automatizados cobrindo isolamento multi-tenant, atomicidade de operações financeiras, soft delete e a interface RAG."
       ]
     },
     "screenshots": [
@@ -204,10 +204,10 @@
       "text": "Foi nesse momento que deixei de enxergar o software apenas como código e passei a enxergá-lo como um produto que precisa continuar funcionando enquanto evolui. A virada de sistema único para SaaS (com um cliente real já usando) tornou concreto o que antes era teórico: isolamento de dados, consistência transacional e testes como documentação viva do comportamento esperado."
     },
     "navigation": {
-      "back_label": "← Início",
-      "back_url": "/",
-      "next_label": "Gestão de Açaí →",
-      "next_url": "/casos/gestao-acai"
+      "back_label": "← E-commerce & Marketplaces",
+      "back_url": "/casos/ecommerce-marketplaces.html",
+      "next_label": "Sistema de Gestão de Açaí →",
+      "next_url": "/casos/gestao-acai.html"
     }
   },
   "en": {
@@ -215,11 +215,11 @@
     "name": "Barber Cashflow",
     "status": "IN PRODUCTION",
     "status_type": "on",
-    "period": "November 2025 – Present (ref. 29/07/2026, ~8 months)",
+    "period": "November 2025 – Present",
     "role": "Own product: designed, built, deployed and maintained entirely by Paulo.",
     "meta": {
       "title": "Barber Cashflow — Paulo Souza",
-      "description": "Multi-tenant SaaS for barbershops: R$245K in transaction volume, ~7,000 sales, tenant isolation validated by tests, N+1 fixed in production."
+      "description": "Multi-tenant SaaS for barbershops. The system processed R$390,680 across 8,965 recorded sales from November 2025 to November 2026."
     },
     "links": [
       {
@@ -230,14 +230,14 @@
     ],
     "metrics": [
       {
-        "value": "R$245K",
-        "label": "in transaction volume processed by the system",
-        "ref": "25/11/2025 – 29/07/2026 · ~8 months"
+        "value": "R$390,680",
+        "label": "in transactions processed by the system",
+        "ref": "Nov 2025 to Nov 2026"
       },
       {
-        "value": "~7,000",
-        "label": "sales recorded in the period",
-        "ref": ""
+        "value": "8,965",
+        "label": "sales recorded",
+        "ref": "Nov 2025 to Nov 2026"
       },
       {
         "value": "5",
@@ -399,8 +399,8 @@
     "result": {
       "heading": "Result",
       "paragraphs": [
-        "R$245K in transaction volume processed by the system between 25/11/2025 and 29/07/2026 (~8 months), with ~7,000 sales recorded and 5 barbers operating daily. Payment method breakdown: PIX R$143,335 · Card R$72,210 · Cash R$30,150.",
-        "No isolation incidents in 8 months with the tenant in production. Cross-tenant access is covered by tests that actively attempt to read another tenant's data and verify the 404 response. The +4,000-line automated test suite covers multi-tenant isolation, financial transaction atomicity, soft delete and the RAG interface."
+        "From November 2025 to November 2026, the system recorded 8,965 sales and processed R$390,680 in transactions.",
+        "No isolation incidents in the first eight months with the tenant in production. Cross-tenant access is covered by tests that actively attempt to read another tenant's data and verify the 404 response. The +4,000-line automated test suite covers multi-tenant isolation, financial transaction atomicity, soft delete and the RAG interface."
       ]
     },
     "learning": {
@@ -415,10 +415,10 @@
       { "file": "/assets/img/barber/05-pwa.webp",         "alt": "PWA installed on mobile" }
     ],
     "navigation": {
-      "back_label": "← Home",
-      "back_url": "/en/",
-      "next_label": "Açaí Management →",
-      "next_url": "/en/cases/acai-management"
+      "back_label": "← E-commerce & Marketplaces",
+      "back_url": "/en/cases/ecommerce-marketplaces.html",
+      "next_label": "Açaí Management System →",
+      "next_url": "/en/cases/acai-management.html"
     }
   }
 }

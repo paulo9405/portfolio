@@ -1,20 +1,30 @@
 {
   "pt": {
     "slug": "gestao-acai",
-    "name": "Gestão de Açaí",
+    "name": "Sistema de Gestão de Açaí",
     "status": "EM PRODUÇÃO",
     "status_type": "on",
     "period": "2026 – Atual · uso diário por funcionários",
     "role": "Desenvolvido integralmente por Paulo, para um estabelecimento real da família.",
     "meta": {
-      "title": "Gestão de Açaí — Paulo Souza",
-      "description": "Sistema de gestão operacional e financeira: fechamento de caixa de ~1h para ~10min, CI/CD com gate 80%, backup diário automatizado para Google Drive."
+      "title": "Sistema de Gestão de Açaí — Paulo Souza",
+      "description": "Sistema de gestão com 4.146 pedidos e R$ 164.568,50 registrados. O fechamento diário passou de cerca de 60 minutos para 10."
     },
     "links": [],
     "metrics": [
       {
-        "value": "~1h → ~10min",
+        "value": "≈ 60 min → 10 min",
         "label": "fechamento de caixa diário",
+        "ref": ""
+      },
+      {
+        "value": "4.146",
+        "label": "pedidos registrados",
+        "ref": ""
+      },
+      {
+        "value": "R$ 164.568,50",
+        "label": "registrados pelo sistema",
         "ref": ""
       },
       {
@@ -25,11 +35,6 @@
       {
         "value": "80%",
         "label": "gate de cobertura: build falha abaixo disso",
-        "ref": ""
-      },
-      {
-        "value": "+115 pedidos · +R$ 4,6 mil",
-        "label": "registrados na primeira semana do módulo de pedidos",
         "ref": ""
       }
     ],
@@ -205,7 +210,7 @@
     "result": {
       "heading": "Resultado",
       "paragraphs": [
-        "Fechamento de caixa diário reduzido de ~1 hora para ~10 minutos. Na primeira semana do módulo de pedidos: +115 pedidos e +R$ 4,6 mil registrados pelo sistema.",
+        "O fechamento de caixa diário passou de cerca de 60 minutos para 10. O sistema registrou 4.146 pedidos e R$ 164.568,50.",
         "~296 testes automatizados rodando contra PostgreSQL real a cada push, com gate de cobertura de 80%. Backup diário automatizado, validado em produção desde 17/07/2026, com rotação de 15 arquivos no Google Drive. Nenhum deploy com CI vermelho desde a implementação do pipeline."
       ]
     },
@@ -225,27 +230,37 @@
     },
     "navigation": {
       "back_label": "← Barber Cashflow",
-      "back_url": "/casos/barber-cashflow",
+      "back_url": "/casos/barber-cashflow.html",
       "next_label": "Nícia Track →",
-      "next_url": "/casos/nicia-track"
+      "next_url": "/casos/nicia-track.html"
     }
   },
   "en": {
     "slug": "acai-management",
-    "name": "Açaí Management",
+    "name": "Açaí Management System",
     "status": "IN PRODUCTION",
     "status_type": "on",
     "period": "2026 – Present · used daily by staff",
     "role": "Built entirely by Paulo, for a real family business.",
     "meta": {
-      "title": "Açaí Management — Paulo Souza",
-      "description": "Operational and financial management system: daily cash closing from ~1h to ~10min, CI/CD with 80% coverage gate, automated daily backup to Google Drive."
+      "title": "Açaí Management System — Paulo Souza",
+      "description": "Açaí delivery management system with 4,146 orders and R$164,568.50 recorded. Daily cash closing fell from about 60 minutes to 10."
     },
     "links": [],
     "metrics": [
       {
-        "value": "~1h → ~10min",
+        "value": "≈ 60 min → 10 min",
         "label": "daily cash closing",
+        "ref": ""
+      },
+      {
+        "value": "4,146",
+        "label": "orders recorded",
+        "ref": ""
+      },
+      {
+        "value": "R$164,568.50",
+        "label": "recorded by the system",
         "ref": ""
       },
       {
@@ -256,11 +271,6 @@
       {
         "value": "80%",
         "label": "coverage gate: build fails below this",
-        "ref": ""
-      },
-      {
-        "value": "+115 orders · R$4.6K",
-        "label": "recorded in the first week of the orders module",
         "ref": ""
       }
     ],
@@ -436,7 +446,7 @@
     "result": {
       "heading": "Result",
       "paragraphs": [
-        "Daily cash closing reduced from ~1 hour to ~10 minutes. In the first week of the orders module: +115 orders and R$4.6K recorded by the system.",
+        "Daily cash closing fell from about 60 minutes to 10. The system recorded 4,146 orders totaling R$164,568.50.",
         "~296 automated tests running against real PostgreSQL on every push, with an 80% coverage gate. Automated daily backup validated in production since 17/07/2026, with rotation of 15 files on Google Drive. No deployment with a red CI since the pipeline was implemented."
       ]
     },
@@ -456,9 +466,9 @@
     },
     "navigation": {
       "back_label": "← Barber Cashflow",
-      "back_url": "/en/cases/barber-cashflow",
+      "back_url": "/en/cases/barber-cashflow.html",
       "next_label": "Nícia Track →",
-      "next_url": "/en/cases/nicia-track"
+      "next_url": "/en/cases/nicia-track.html"
     }
   }
 }

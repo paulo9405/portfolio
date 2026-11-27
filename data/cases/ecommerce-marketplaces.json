@@ -1,0 +1,362 @@
+{
+  "pt": {
+    "slug": "ecommerce-marketplaces",
+    "name": "Bárbara Perfumes & Importados — Operações de E-commerce & Marketplaces",
+    "status": "ATUAÇÃO ATUAL",
+    "status_type": "on",
+    "period": "Ago 2026 – Atual · Prestação de serviços",
+    "role": "Atuo na estruturação e gestão da operação digital, com foco em marketplaces, ERP, integrações, dados, automação e melhoria de processos.",
+    "meta": {
+      "title": "Bárbara Perfumes & Importados — Operações de E-commerce & Marketplaces — Paulo Souza",
+      "description": "Operações de e-commerce na Bárbara Perfumes & Importados. Bling como ERP mestre e ≈ R$ 82,4 mil em vendas na nova operação multicanal em cerca de dois meses."
+    },
+    "links": [],
+    "metrics": [
+      {
+        "value": "≈ R$ 82,4 mil",
+        "label": "em vendas na nova operação multicanal em cerca de dois meses"
+      },
+      {
+        "value": "4",
+        "label": "canais de venda integrados ao Bling"
+      }
+    ],
+    "stack_heading": "FERRAMENTAS E CANAIS",
+    "stack": [
+      "ERP Bling",
+      "Mercado Livre",
+      "Shopee",
+      "TikTok Shop",
+      "Nuvemshop"
+    ],
+    "problem": {
+      "heading": "O problema",
+      "paragraphs": [
+        "A operação original da empresa possuía histórico aproximado de R$ 1,8 milhão em vendas brutas em dez meses, com meses acima de R$ 300 mil. A suspensão do principal canal interrompeu o fluxo de vendas nesse canal e expôs o risco da concentração.",
+        "Participei da reorganização e da retomada operacional. O desafio era distribuir as vendas entre canais com regras diferentes e manter catálogo, estoque, pedidos e rotinas fiscais sincronizados."
+      ]
+    },
+    "architecture": {
+      "heading": "Arquitetura operacional",
+      "description": "O Bling é o sistema mestre da operação e se integra a Mercado Livre, Shopee, TikTok Shop e Nuvemshop. A partir do ERP, organizo o catálogo por SKU e EAN/GTIN, padronizo títulos, atributos, categorias, NCM, CEST, CFOP e origem fiscal, e confiro os vínculos entre produtos e anúncios. Na rotina, acompanho sincronização, estoque Geral e Full, reservas, pedidos, emissão de NF-e, retorno da SEFAZ, XML e etiquetas. Uso dados de custos, preços, margens, promoções e desempenho por canal para avaliar cenários comerciais.",
+      "diagram_note": "Bling como ERP mestre ligado a Mercado Livre, Shopee, TikTok Shop e Nuvemshop. O fluxo reúne catálogo, SKU e EAN, estoque, pedidos, fiscal, preços, margens e indicadores.",
+      "svg_path": "/assets/img/ecommerce/diagram-pt.svg",
+      "width": 440,
+      "height": 310
+    },
+    "decisions": [
+      {
+        "label": "DECISÃO 1",
+        "title": "Bling como sistema mestre",
+        "items": [
+          {
+            "key": "Problema",
+            "value": "Dados espalhados pelos canais aumentavam o risco de divergência em estoque, cadastros e pedidos."
+          },
+          {
+            "key": "Alternativas",
+            "value": "Manter controles por canal ou adotar uma base operacional comum."
+          },
+          {
+            "key": "Escolha",
+            "value": "Centralizar a operação no Bling e sincronizar os canais a partir dele."
+          },
+          {
+            "key": "Resultado",
+            "value": "Mais padronização e visibilidade sobre cadastros, estoque e pedidos na operação multicanal."
+          }
+        ]
+      },
+      {
+        "label": "DECISÃO 2",
+        "title": "Padronização do catálogo",
+        "items": [
+          {
+            "key": "Problema",
+            "value": "Cadastros inconsistentes entre canais dificultavam a integração e a manutenção dos anúncios."
+          },
+          {
+            "key": "Alternativas",
+            "value": "Corrigir cadastros individualmente em cada canal ou manter um padrão comum no ERP."
+          },
+          {
+            "key": "Escolha",
+            "value": "Padronizar SKU, EAN/GTIN, títulos, atributos, categorias, dados fiscais e vínculos produto/anúncio."
+          },
+          {
+            "key": "Resultado",
+            "value": "Catálogo mais organizado e manutenção operacional mais previsível."
+          }
+        ]
+      },
+      {
+        "label": "DECISÃO 3",
+        "title": "Precificação por canal",
+        "items": [
+          {
+            "key": "Problema",
+            "value": "Comissões, impostos e custos logísticos variam entre canais."
+          },
+          {
+            "key": "Alternativas",
+            "value": "Usar um preço único ou avaliar custos e margem de cada canal."
+          },
+          {
+            "key": "Escolha",
+            "value": "Analisar margem por canal, considerando custos do produto, comissões, impostos, logística e promoções."
+          },
+          {
+            "key": "Resultado",
+            "value": "Decisões de preço e promoção passaram a considerar a margem junto com o faturamento."
+          }
+        ]
+      },
+      {
+        "label": "DECISÃO 4",
+        "title": "Operação multicanal",
+        "items": [
+          {
+            "key": "Problema",
+            "value": "A dependência do principal canal expôs a operação à interrupção de vendas quando ele foi suspenso."
+          },
+          {
+            "key": "Alternativas",
+            "value": "Concentrar a retomada em um canal ou distribuir a operação entre vários canais."
+          },
+          {
+            "key": "Escolha",
+            "value": "Reestruturar a operação entre Mercado Livre, Shopee, TikTok Shop e Nuvemshop."
+          },
+          {
+            "key": "Resultado",
+            "value": "A nova operação multicanal registrou ≈ R$ 82,4 mil em vendas em cerca de dois meses."
+          }
+        ]
+      }
+    ],
+    "production": {
+      "heading": "Incidente operacional",
+      "incidents": [
+        {
+          "marker": "INCIDENTE",
+          "title": "Suspensão do principal canal de vendas",
+          "items": [
+            {
+              "key": "Problema",
+              "value": "O principal canal de vendas da empresa foi suspenso."
+            },
+            {
+              "key": "Impacto",
+              "value": "As vendas naquele canal foram interrompidas. A continuidade da operação passou a depender da retomada por outros canais."
+            },
+            {
+              "key": "Ação",
+              "value": "Participei da reorganização multicanal com o Bling como base operacional. Nas rotinas de suporte, investigo inconsistências de integração, reúno evidências, documento chamados e acompanho ações com o suporte dos marketplaces."
+            },
+            {
+              "key": "Resultado",
+              "value": "A empresa retomou as vendas com uma operação distribuída entre quatro canais, que registrou ≈ R$ 82,4 mil em cerca de dois meses."
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "heading": "Resultados",
+      "paragraphs": [
+        "A nova operação multicanal registrou aproximadamente R$ 82.440,93 em vendas em cerca de dois meses. Minha participação direta foi na reorganização e estruturação dessa operação após a suspensão do principal canal.",
+        "Uso dados operacionais e comerciais para comparar cenários de preço, margem, estoque e promoções por canal. A base comum no Bling também facilita o diagnóstico de divergências entre produtos, anúncios, estoque e pedidos."
+      ]
+    },
+    "learning": {
+      "heading": "Aprendizado",
+      "text": "Em uma operação multicanal, padronizar os dados no ERP me ajuda a rastrear divergências até a origem. Entender o custo de cada canal me permite decidir onde vender, qual preço praticar e quando uma promoção faz sentido."
+    },
+    "navigation": {
+      "back_label": "← Início",
+      "back_url": "/",
+      "next_label": "Barber Cashflow →",
+      "next_url": "/casos/barber-cashflow.html"
+    }
+  },
+  "en": {
+    "slug": "ecommerce-marketplaces",
+    "name": "Bárbara Perfumes & Importados — E-commerce & Marketplace Operations",
+    "status": "CURRENT ENGAGEMENT",
+    "status_type": "on",
+    "period": "Aug 2026 – Present · Contract engagement",
+    "role": "I help set up and run the digital operation, focusing on marketplaces, ERP, integrations, data, automation and process improvement.",
+    "meta": {
+      "title": "Bárbara Perfumes & Importados — E-commerce & Marketplace Operations — Paulo Souza",
+      "description": "E-commerce operations at Bárbara Perfumes & Importados. Bling ERP connects four sales channels, with about R$82.4K in sales in two months across the new operation."
+    },
+    "links": [],
+    "metrics": [
+      {
+        "value": "≈ R$82.4K",
+        "label": "in sales across the new multichannel operation in about two months"
+      },
+      {
+        "value": "4",
+        "label": "sales channels integrated with Bling"
+      }
+    ],
+    "stack_heading": "TOOLS AND CHANNELS",
+    "stack": [
+      "Bling ERP",
+      "Mercado Livre",
+      "Shopee",
+      "TikTok Shop",
+      "Nuvemshop"
+    ],
+    "problem": {
+      "heading": "The problem",
+      "paragraphs": [
+        "The company’s original operation had recorded approximately R$1.8 million in gross sales over ten months, with some months exceeding R$300,000. The suspension of its main sales channel halted sales there and exposed the risk of relying on a single channel.",
+        "I helped reorganize and restart the operation. The challenge was to spread sales across channels with different requirements while keeping the catalog, inventory, orders and tax invoicing in sync."
+      ]
+    },
+    "architecture": {
+      "heading": "Operational Architecture",
+      "description": "Bling is the operational system of record and integrates with Mercado Livre, Shopee, TikTok Shop and Nuvemshop. In the ERP, I organize the catalog by SKU and EAN/GTIN, standardize titles, attributes, categories, Brazilian tax classifications and operation codes (NCM, CEST and CFOP) and tax origin, and verify product-to-listing mappings. I monitor synchronization, general and Full fulfillment inventory, stock reservations, orders, NF-e issuance, SEFAZ responses, XML files and shipping labels. I use cost, pricing, margin, promotion and channel performance data to evaluate commercial scenarios.",
+      "diagram_note": "Bling ERP connects Mercado Livre, Shopee, TikTok Shop and Nuvemshop. The flow covers products, SKU and EAN, inventory, orders, tax invoicing, pricing, margins and KPIs.",
+      "svg_path": "/assets/img/ecommerce/diagram-en.svg",
+      "width": 440,
+      "height": 310
+    },
+    "decisions": [
+      {
+        "label": "DECISION 1",
+        "title": "Bling as the system of record",
+        "items": [
+          {
+            "key": "Problem",
+            "value": "Data spread across sales channels increased the risk of mismatched inventory, product records and orders."
+          },
+          {
+            "key": "Alternatives",
+            "value": "Keep separate records for each channel or use a shared system of record."
+          },
+          {
+            "key": "Choice",
+            "value": "Centralize operations in Bling and synchronize the sales channels from there."
+          },
+          {
+            "key": "Outcome",
+            "value": "More consistent records and better visibility into products, inventory and orders across channels."
+          }
+        ]
+      },
+      {
+        "label": "DECISION 2",
+        "title": "Catalog standardization",
+        "items": [
+          {
+            "key": "Problem",
+            "value": "Inconsistent product records made it difficult to integrate and maintain listings across channels."
+          },
+          {
+            "key": "Alternatives",
+            "value": "Fix records separately on each channel or maintain a common standard in the ERP."
+          },
+          {
+            "key": "Choice",
+            "value": "Standardize SKUs, EAN/GTIN, titles, attributes, categories, tax data and product-to-listing mappings."
+          },
+          {
+            "key": "Outcome",
+            "value": "A more organized catalog and more predictable maintenance."
+          }
+        ]
+      },
+      {
+        "label": "DECISION 3",
+        "title": "Pricing by channel",
+        "items": [
+          {
+            "key": "Problem",
+            "value": "Commissions, taxes and fulfillment costs vary by channel."
+          },
+          {
+            "key": "Alternatives",
+            "value": "Use one price across all channels or evaluate costs and margins separately."
+          },
+          {
+            "key": "Choice",
+            "value": "Evaluate margins by channel, accounting for product costs, commissions, taxes, fulfillment and promotions."
+          },
+          {
+            "key": "Outcome",
+            "value": "Pricing and promotion decisions could account for margin alongside revenue."
+          }
+        ]
+      },
+      {
+        "label": "DECISION 4",
+        "title": "Multichannel operations",
+        "items": [
+          {
+            "key": "Problem",
+            "value": "Relying on the main channel exposed the business to a sales interruption when that channel was suspended."
+          },
+          {
+            "key": "Alternatives",
+            "value": "Restart sales on one channel or spread the operation across several channels."
+          },
+          {
+            "key": "Choice",
+            "value": "Reorganize the operation across Mercado Livre, Shopee, TikTok Shop and Nuvemshop."
+          },
+          {
+            "key": "Outcome",
+            "value": "The new multichannel operation recorded about R$82.4K in sales in about two months."
+          }
+        ]
+      }
+    ],
+    "production": {
+      "heading": "Operational Incident",
+      "incidents": [
+        {
+          "marker": "INCIDENT",
+          "title": "Suspension of the main sales channel",
+          "items": [
+            {
+              "key": "Problem",
+              "value": "The company’s main sales channel was suspended."
+            },
+            {
+              "key": "Impact",
+              "value": "Sales on that channel stopped. Business continuity depended on resuming sales through other channels."
+            },
+            {
+              "key": "Action",
+              "value": "I helped restructure the operation across channels using Bling as the system of record. In day-to-day support, I investigate integration issues, gather evidence, document tickets and follow up on actions with marketplace support teams."
+            },
+            {
+              "key": "Outcome",
+              "value": "The company resumed sales across four channels, recording about R$82.4K in about two months."
+            }
+          ]
+        }
+      ]
+    },
+    "result": {
+      "heading": "Results",
+      "paragraphs": [
+        "The new multichannel operation recorded approximately R$82,440.93 in sales in about two months. I helped reorganize and set up that operation after the main sales channel was suspended.",
+        "I use operational and commercial data to compare pricing, margins, inventory and promotion scenarios by channel. The shared records in Bling also make it easier to trace discrepancies across products, listings, stock and orders."
+      ]
+    },
+    "learning": {
+      "heading": "What I Learned",
+      "text": "In multichannel operations, standardizing ERP records helps me trace discrepancies to their source. Understanding the cost of each channel helps me decide where to sell, what price to set and when a promotion makes sense."
+    },
+    "navigation": {
+      "back_label": "← Home",
+      "back_url": "/en/",
+      "next_label": "Barber Cashflow →",
+      "next_url": "/en/cases/barber-cashflow.html"
+    }
+  }
+}

@@ -236,7 +236,7 @@
     },
     "navigation": {
       "back_label": "← Nícia Track",
-      "back_url": "/casos/nicia-track",
+      "back_url": "/casos/nicia-track.html",
       "next_label": "",
       "next_url": ""
     }
@@ -478,7 +478,7 @@
     },
     "navigation": {
       "back_label": "← Nícia Track",
-      "back_url": "/en/cases/nicia-track",
+      "back_url": "/en/cases/nicia-track.html",
       "next_label": "",
       "next_url": ""
     }

@@ -1,10 +1,40 @@
 # PORTFOLIO_BRIEF.md
 
-> Documento-fonte para construção do portfólio de **Paulo Souza** — Desenvolvedor Backend/Full Stack Python.
-> Este arquivo é a especificação. O Claude Code deve tratá-lo como contrato: conteúdo, estrutura e
-> restrições saem daqui. Onde houver dúvida, perguntar antes de inventar.
+> Documento-fonte do portfólio de **Paulo Souza**. A revisão de 27/11/2026 abaixo define
+> o posicionamento e as métricas vigentes. O brief original permanece como registro das fases 0–7.
+
+## Revisão de 27/11/2026 — E-commerce Operations & Technology
+
+- **Identidade profissional.** Operações de e-commerce e marketplaces com ERP Bling,
+  integrações, dados e automação. A experiência em desenvolvimento com Python e APIs sustenta
+  o trabalho de integrar sistemas, resolver problemas e medir resultados.
+- **Experiência atual.** Bárbara Perfumes & Importados, prestação de serviços desde agosto de 2026.
+  Bling como ERP mestre para Mercado Livre, Shopee, TikTok Shop e Nuvemshop. O caso cobre catálogo,
+  estoque, pedidos, fiscal, precificação por canal, margem, indicadores e acompanhamento de incidentes.
+- **Resultado autorizado.** A nova operação multicanal registrou aproximadamente R$ 82.440,93 em
+  vendas em cerca de dois meses, após a suspensão do principal canal. Paulo participou da
+  reorganização e estruturação dessa operação. A operação original da empresa registrava
+  aproximadamente R$ 1,8 milhão em vendas brutas em dez meses, com meses acima de R$ 300 mil.
+- **Ordem dos casos.** Bárbara Perfumes & Importados → Barber Cashflow → Sistema de Gestão de
+  Açaí → Nícia Track → Automação e Web Scraping. O header leva ao caso de E-commerce no idioma atual.
+- **Métricas dos projetos.** Barber Cashflow registrou 8.965 vendas e movimentou R$ 390.680 de
+  novembro de 2025 a novembro de 2026. Gestão de Açaí registrou 4.146 pedidos e R$ 164.568,50,
+  com fechamento diário de cerca de 60 para 10 minutos. Nícia Track está em produção em
+  infraestrutura AWS administrada por Paulo, com 98 capítulos e cerca de 800 questões. A
+  plataforma foi utilizada na preparação de candidata aprovada no concurso público.
+- **Trajetória.** Formação em Análise e Desenvolvimento de Sistemas, dois anos cursados de
+  BSc em Ciência da Computação na Irlanda e inglês fluente. Paulo viveu quatro anos na Irlanda
+  e trabalhou cerca de três anos e meio no SPAR — Irlanda (set/2022 a fev/2026).
+- **Currículos.** O Hero oferece os perfis E-commerce & Marketplaces e Desenvolvimento de Software
+  em um menu compacto. Os arquivos ficam em `assets/cv/` e são configurados por idioma em
+  `data/content.json`. A opção de E-commerce EN aparece quando `Paulo_Souza_CV_Ecommerce_EN.pdf`
+  estiver disponível no build.
+- **Implementação.** Home e casos em PT/EN, com dados nos JSONs existentes e template único de caso.
+  Preservar o painel escuro, os componentes, os tokens e o build estático Python + Jinja2.
 
 ---
+
+> A partir daqui, especificação histórica das fases 0–7.
 
 ## 0. Objetivo e público
 
@@ -103,7 +133,7 @@ Cada projeto tem uma página própria. A ordem abaixo é a ordem de exibição.
 - **Stack:** Django, Django REST Framework, JWT, PostgreSQL, Docker, Nginx, Cloudflare, PWA, OpenAI Embeddings + FAISS
 - **Prova externa:** vídeo de demonstração — https://www.youtube.com/watch?v=r9bsFbj2NdE
 
-**Números-chave — atualizados em 29/07/2026 (usar o fraseado exato abaixo — ver §7):**
+**Recorte histórico de 29/07/2026:**
 - **+R$ 245 mil em volume transacionado pelo sistema**, entre 25/11/2025 e 29/07/2026 (~8 meses)
 - **~7.000 vendas registradas** no mesmo período
 - 5 barbeiros operando diariamente
@@ -561,7 +591,7 @@ página que cai em português no meio da navegação em inglês passa impressão
    tecnologia". Se a frase sobrevive à remoção do adjetivo, o adjetivo sai.
 5. **A lacuna de experiência em time não aparece no portfólio.** É assunto de entrevista, onde há
    espaço para enquadrar. Numa página web vira só um ponto fraco solto.
-6. **Não usar "MOST" nem o nome da empresa do desafio técnico** em lugar nenhum.
+6. **Usar a nomenclatura genérica do caso de automação** em todo o portfólio.
 7. **Sem contradição de status.** Se um projeto está no portfólio, ele está no CV, e vice-versa.
 
 ---
@@ -585,9 +615,8 @@ página que cai em português no meio da navegação em inglês passa impressão
 | `nicia-track/` | `assets/img/nicia/` |
 | `automacao-scraping/` | `assets/img/automacao/` |
 
-> A pasta de origem do último caso **não pode** se chamar `mostqi`: o nome da empresa apareceria
-> no caminho da imagem dentro do HTML, contrariando a decisão de não citá-la. Mesmo cuidado com
-> o nome do repositório — nada de `mostqi` em path, branch, commit ou README.
+> Usar a nomenclatura genérica da tabela para o último caso. O nome da empresa do desafio técnico
+> deve ficar fora dos paths, branches, commits, metadados e documentação pública.
 
 **Barber Cashflow — 4 imagens:**
 1. Dashboard financeiro (lucro líquido, conciliação por forma de pagamento)

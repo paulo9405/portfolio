@@ -53,19 +53,24 @@
 </head>
 <body>
   <header class="site-header">
-    <nav class="nav" aria-label="Navegação principal">
+    <nav class="nav" aria-label="{{ 'Navegação principal' if lang == 'pt' else 'Main navigation' }}">
       <a href="{{ root_url }}" class="nav__brand">Paulo Souza</a>
 
-      <div class="nav__lang" aria-label="Seletor de idioma">
-        {% if lang == "pt" %}
-          <span class="nav__lang-current" aria-current="true">PT</span>
-          <span class="nav__lang-sep" aria-hidden="true">|</span>
-          <a href="{{ hreflang_en }}" class="nav__lang-link" hreflang="en" lang="en">EN</a>
-        {% else %}
-          <a href="{{ hreflang_pt }}" class="nav__lang-link" hreflang="pt-BR" lang="pt-BR">PT</a>
-          <span class="nav__lang-sep" aria-hidden="true">|</span>
-          <span class="nav__lang-current" aria-current="true">EN</span>
-        {% endif %}
+      <div class="nav__links">
+        <a href="{{ '/casos/' if lang == 'pt' else '/en/cases/' }}ecommerce-marketplaces.html"
+           class="nav__section-link"
+           {% if case is defined and case.slug == 'ecommerce-marketplaces' %}aria-current="page"{% endif %}>E-commerce</a>
+        <div class="nav__lang" role="group" aria-label="{{ 'Idioma' if lang == 'pt' else 'Language' }}">
+          {% if lang == "pt" %}
+            <span class="nav__lang-current" aria-current="true">PT</span>
+            <span class="nav__lang-sep" aria-hidden="true">|</span>
+            <a href="{{ en_url }}" class="nav__lang-link" hreflang="en" lang="en">EN</a>
+          {% else %}
+            <a href="{{ pt_url }}" class="nav__lang-link" hreflang="pt-BR" lang="pt-BR">PT</a>
+            <span class="nav__lang-sep" aria-hidden="true">|</span>
+            <span class="nav__lang-current" aria-current="true">EN</span>
+          {% endif %}
+        </div>
       </div>
     </nav>
   </header>

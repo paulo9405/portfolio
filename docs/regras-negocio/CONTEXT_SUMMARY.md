@@ -1,4 +1,27 @@
-# CONTEXT_SUMMARY.md — Entendimento da Fase de Leitura
+# CONTEXT_SUMMARY.md — Contexto do portfólio
+
+## Estado da revisão de 27/11/2026
+
+- O posicionamento atual é **E-commerce Operations & Technology**, com experiência em
+  marketplaces, ERP Bling, integrações, dados, automação e desenvolvimento em Python.
+- A atuação atual é uma prestação de serviços para **Bárbara Perfumes & Importados** desde
+  agosto de 2026. O caso mostra a operação com Bling como ERP mestre e quatro canais de
+  venda. A nova operação registrou aproximadamente R$ 82.440,93 em cerca de dois meses.
+  O histórico de R$ 1,8 milhão em dez meses pertence à operação original da empresa.
+- A Home e o header apresentam o caso de E-commerce em PT e EN. A navegação passa por
+  E-commerce, Barber Cashflow, Sistema de Gestão de Açaí, Nícia Track e Automação e Web Scraping.
+- A revisão atualiza os números de Barber (8.965 vendas e R$ 390.680, nov/2025 a nov/2026)
+  e Açaí (4.146 pedidos, R$ 164.568,50 e fechamento diário de cerca de 60 para 10 minutos).
+  Nícia Track tem 98 capítulos e cerca de 800 questões, roda na AWS administrada por Paulo
+  e foi utilizada na preparação de candidata aprovada no concurso público.
+- A seção Sobre registra quatro anos de vivência na Irlanda, cerca de três anos e meio
+  no SPAR — Irlanda (set/2022 a fev/2026), inglês fluente, formação em ADS e dois anos
+  cursados de BSc em Ciência da Computação.
+- O menu do Hero e os links da seção Contato usam a mesma configuração de CVs. O build
+  oferece E-commerce e Desenvolvimento de Software em PT e Desenvolvimento de Software
+  em EN. O link de E-commerce EN fica condicionado à presença do PDF configurado.
+
+## Registro histórico da fase de leitura
 
 > Resumo do que entendi após ler o BRIEF, o ROADMAP, todo o `docs/base-dados/`
 > (incl. o CV em PDF) e listar `prints/`. **O BRIEF é o contrato e vence qualquer
@@ -7,10 +30,10 @@
 ## Regras inegociáveis que estou carregando
 - **BRIEF > base-dados** em qualquer conflito; conflito eu reporto, não resolvo sozinho.
 - **Não inventar** número, métrica, tecnologia ou resultado que não esteja no BRIEF.
-- **O nome "mostqi"/"MOST" não pode aparecer** em nenhum lugar do site nem em
-  arquivo, pasta, branch, commit, README ou path de imagem. O projeto se chama
-  **"Automação e Web Scraping"**. A pasta `prints/mostqi/` precisa virar
-  `prints/automacao-scraping/` (blocker de Fase 5). O portal consultado (Portal da
+- O nome da empresa do desafio técnico deve ficar fora do site, dos arquivos públicos,
+  branches, commits, README e paths de imagens. O projeto se chama
+  **"Automação e Web Scraping"** e a pasta de capturas usa
+  `prints/automacao-scraping/`. O portal consultado (Portal da
   Transparência) é público e pode ser citado; a empresa do desafio, não.
 - **Nenhuma fase começa sem aprovação explícita do Paulo.**
 
@@ -79,7 +102,7 @@ Zero framework JS, mobile-first 360px, Lighthouse ≥95, `docs/` fica privado.
 - `prints/barber-cashflow/` — vazia
 - `prints/acai-gestao/` — vazia
 - `prints/nicia-track/` — vazia
-- `prints/mostqi/` — vazia **e com nome proibido; renomear para `automacao-scraping/`**
+- Pasta original do desafio técnico — vazia, com renomeação prevista para `prints/automacao-scraping/`
 Ou seja: nenhum screenshot foi gerado ainda (pendência do Paulo, blocker de Fase 5).
 
 ## Lacunas para executar a Fase 0
@@ -87,7 +110,7 @@ Posso fazer localmente sem perguntar nada: `git init`; estrutura de pastas (§5)
 `build.py` mínimo (lê `content.json` → renderiza `templates/` → escreve `dist/`);
 `content.json` com esqueleto de chaves `pt`/`en` sem texto final; `templates/base.html`
 + `index.html` provisória ("em construção"); `requirements.txt` (jinja2); `README.md`;
-`.gitignore`; e renomear `prints/mostqi/` → `prints/automacao-scraping/`. Também copiar
+`.gitignore` e usar `prints/automacao-scraping/` para o desafio técnico. Também copiar
 `assets/cv/PauloSouza-CV-2026-PT.pdf` a partir do CV existente.
 **Depende do Paulo (contas externas):** criar o repositório GitHub `paulo-portfolio`,
 conectar o Cloudflare Pages, apontar `portfolio.paulodev.net`, ligar Full (strict) +

@@ -1,0 +1,30 @@
+<svg viewBox="0 0 440 310" xmlns="http://www.w3.org/2000/svg" xml:lang="pt">
+  <rect width="440" height="310" fill="#0d0d0d"/>
+  <g fill="none" stroke="#3d8a5f" stroke-width="1.5">
+    <path d="M180 101h32 M212 35v132 M212 35h36 M212 79h36 M212 123h36 M212 167h36"/>
+    <path d="M100 131v79 m-5-5 5 5 5-5"/>
+  </g>
+  <rect x="20" y="71" width="160" height="60" rx="5" fill="#131313" stroke="#3d8a5f"/>
+  <g fill="#131313" stroke="#242424">
+    <rect x="248" y="18" width="172" height="34" rx="5"/>
+    <rect x="248" y="62" width="172" height="34" rx="5"/>
+    <rect x="248" y="106" width="172" height="34" rx="5"/>
+    <rect x="248" y="150" width="172" height="34" rx="5"/>
+    <rect x="20" y="215" width="400" height="77" rx="5"/>
+  </g>
+  <g font-family="IBM Plex Mono, Courier New, monospace" font-size="15" fill="#e4e4e4">
+    <text x="100" y="98" text-anchor="middle" font-weight="bold">Bling</text>
+    <text x="100" y="116" text-anchor="middle" fill="#5ab882" font-size="13">ERP mestre</text>
+    <g text-anchor="middle">
+    <text x="334" y="40">Mercado Livre</text>
+    <text x="334" y="84">Shopee</text>
+    <text x="334" y="128">TikTok Shop</text>
+    <text x="334" y="172">Nuvemshop</text>
+    </g>
+    <g fill="#c0c0c0">
+      <text x="38" y="237">Produtos · SKU · EAN</text>
+      <text x="38" y="258">Estoque · Pedidos · Fiscal / NF-e</text>
+      <text x="38" y="279">Preços · Margens · Indicadores</text>
+    </g>
+  </g>
+</svg>

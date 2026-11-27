@@ -60,7 +60,7 @@
 <section class="case-section section" id="stack">
   <div class="container">
     <div class="section-header">
-      <span class="section-header__label">STACK</span>
+      <span class="section-header__label">{{ case.stack_heading | default('STACK') }}</span>
     </div>
     <div class="chip-list">
       {% for chip in case.stack %}
@@ -95,7 +95,8 @@
          alt="{{ case.architecture.diagram_note | default('Diagrama de arquitetura') }}"
          class="case-diagram"
          loading="lazy"
-         width="880" height="280">
+         width="{{ case.architecture.width | default(880) }}"
+         height="{{ case.architecture.height | default(280) }}">
     {% elif case.architecture.diagram_note | default('') %}
     <div class="case-diagram-placeholder" role="img" aria-label="{{ case.architecture.diagram_note }}">
       <span class="case-diagram-placeholder__label">{{ case.architecture.diagram_note }}</span>

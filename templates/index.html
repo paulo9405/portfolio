@@ -40,7 +40,10 @@
 
       <div class="hero__name-block animate-line" style="--i:1">
         <h1 class="hero__name" id="hero-name">{{ hero.name }}</h1>
-        <p class="hero__role">{{ hero.role }}</p>
+        <p class="hero__role">
+          {{ hero.role }}
+          <span class="hero__specialties">{{ hero.specialties }}</span>
+        </p>
       </div>
 
       <p class="hero__tagline animate-line" style="--i:2">{{ hero.tagline }}</p>
@@ -52,10 +55,18 @@
       </ul>
 
       <div class="hero__ctas animate-line" style="--i:4">
-        <a href="{{ contact.cv_url }}"
-           class="btn btn--primary"
-           download
-           aria-label="{{ contact.cv_label }}">{{ hero.cta_cv }}</a>
+        {% if cv %}
+        <div class="cv-menu" data-cv-menu>
+          <button type="button" class="btn btn--primary" id="cv-trigger" hidden
+                  aria-haspopup="menu" aria-expanded="false" aria-controls="cv-options">{{ hero.cta_cv }}</button>
+          <div class="cv-menu__options" id="cv-options" role="menu" aria-labelledby="cv-trigger" hidden>
+            {% for option in cv %}
+            <a href="{{ option.url }}" role="menuitem" tabindex="-1" download>{{ option.label }}</a>
+            {% endfor %}
+          </div>
+          <noscript><a href="#cv" class="btn btn--primary">{{ hero.cta_cv }}</a></noscript>
+        </div>
+        {% endif %}
         <a href="{{ contact.github_url }}"
            class="btn btn--ghost"
            target="_blank"
@@ -121,7 +132,7 @@
           <span class="chip">{{ chip }}</span>
           {% endfor %}
         </div>
-        <a href="{{ '/en/cases/' if lang == 'en' else '/casos/' }}{{ case.slug }}"
+        <a href="{{ '/en/cases/' if lang == 'en' else '/casos/' }}{{ case.slug }}.html"
            class="case-card__link">
           {% if lang == "pt" %}Ver o caso completo →{% else %}Read the full case →{% endif %}
         </a>
@@ -187,12 +198,16 @@
            rel="noopener noreferrer">{{ contact.github_handle }}</a>
       </div>
 
-      <div class="contact-item">
+      {% if cv %}
+      <div class="contact-item" id="cv">
         <span class="contact-item__label">CV</span>
-        <a href="{{ contact.cv_url }}"
+        {% for option in cv %}
+        <a href="{{ option.url }}"
            class="contact-item__link"
-           download>{{ contact.cv_label }}</a>
+           download>{{ option.label }}</a>
+        {% endfor %}
       </div>
+      {% endif %}
 
       <div class="contact-item">
         <span class="contact-item__label">{% if lang == "pt" %}Localização{% else %}Location{% endif %}</span>

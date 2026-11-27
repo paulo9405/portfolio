@@ -20,6 +20,7 @@ Fase 4 — Os outros três casos
 Fase 5 — Diagramas e imagens
 Fase 6 — Versão em inglês
 Fase 7 — SEO, acessibilidade e auditoria final
+Fase 8 — Reposicionamento E-commerce e atualização de métricas
 ```
 
 **Princípio que vale para o roadmap inteiro:** o site vai ao ar na Fase 0, ainda vazio.
@@ -228,6 +229,23 @@ Fechar o que faz o site ser encontrado, compartilhado e usável por qualquer pes
 
 ---
 
+## Fase 8 — Reposicionamento E-commerce e atualização de métricas
+
+Revisão local de 27/11/2026.
+
+- Reposicionar o Hero, as provas, os quatro grupos de competências e o Sobre em PT/EN.
+- Integrar a atuação na Bárbara Perfumes & Importados como primeiro card e novo caso do
+  template existente, com link no header, diagrama operacional, decisões e registro de incidente.
+- Encadear os cinco casos e apontar a troca de idioma para a página equivalente.
+- Oferecer os dois perfis de currículo no menu do Hero, com teclado, Escape e clique fora.
+  Exibir somente os PDFs disponíveis para o idioma da página.
+- Atualizar Barber Cashflow, Gestão de Açaí e Nícia Track com as métricas desta revisão.
+- Atualizar título, descrição, Open Graph, JSON-LD, URLs alternativas e sitemap.
+- Validar build estático, rotas, cards, navegação, mobile a 360 px, downloads, ausência
+  de PDF opcional e metadados antes da revisão local do Paulo.
+
+---
+
 ## Portões humanos (não são do Claude Code)
 
 | Depois da fase | O Paulo precisa |
@@ -240,7 +258,7 @@ Fechar o que faz o site ser encontrado, compartilhado e usável por qualquer pes
 
 ---
 
-## Pendências que bloqueiam fases
+## Registro de pendências das fases originais
 
 | Pendência | Bloqueia |
 |---|---|
@@ -249,4 +267,4 @@ Fechar o que faz o site ser encontrado, compartilhado e usável por qualquer pes
 | Repositório público só de infraestrutura do Açaí, se for fazer | Fase 4 |
 | CV em inglês | Fase 6 |
 | CV em português atualizado com R$ 245 mil e ~7.000 vendas | Fase 2 |
-| Renomear a pasta de prints `mostqi` → `automacao-scraping` | Fase 5 |
+| Usar `automacao-scraping` como nome da pasta de prints do desafio técnico | Fase 5 |

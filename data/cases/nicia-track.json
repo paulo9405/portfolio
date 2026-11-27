@@ -4,17 +4,27 @@
     "name": "Nícia Track",
     "status": "EM PRODUÇÃO",
     "status_type": "on",
-    "period": "2025 – Atual · plataforma de estudos em uso diário",
-    "role": "Desenvolvido integralmente por Paulo. Migração completa de Render para AWS realizada em produção.",
+    "period": "2025 – Atual",
+    "role": "Desenvolvi a plataforma, fiz a migração para a AWS e administro a infraestrutura em produção.",
     "meta": {
       "title": "Nícia Track — Paulo Souza",
-      "description": "Plataforma de questões para estudos: 800 questões, 13 disciplinas, ~3.171 linhas de testes. Migração Render → AWS EC2 + RDS + S3."
+      "description": "Plataforma de estudos para concurso público em produção na AWS, com 98 capítulos e cerca de 800 questões. Utilizada na preparação de candidata aprovada."
     },
     "links": [],
     "metrics": [
       {
-        "value": "800",
-        "label": "questões em 13 disciplinas",
+        "value": "Aprovação",
+        "label": "Utilizada na preparação de candidata aprovada no concurso público.",
+        "ref": ""
+      },
+      {
+        "value": "98",
+        "label": "capítulos de estudo",
+        "ref": ""
+      },
+      {
+        "value": "≈ 800",
+        "label": "questões",
         "ref": ""
       },
       {
@@ -26,11 +36,6 @@
         "value": "Render → AWS",
         "label": "migração realizada em produção: EC2 + RDS + S3",
         "ref": ""
-      },
-      {
-        "value": "1 usuária ativa",
-        "label": "uso diário na preparação para concursos e processos seletivos",
-        "ref": ""
       }
     ],
     "stack": [
@@ -40,7 +45,7 @@
     "problem": {
       "heading": "O problema",
       "paragraphs": [
-        "Plataforma de questões para estudos com conteúdo real e uma usuária ativa, em uso diário na preparação para concursos públicos e processos seletivos. O sistema foi iniciado no Render, solução adequada para o MVP. À medida que a plataforma cresceu, surgiram limitações práticas: instância hibernando em idle, sem suporte a armazenamento persistente de arquivos de mídia entre deploys, e necessidade de controle maior sobre a infraestrutura.",
+        "Criei a plataforma para apoiar a preparação para um concurso público. O sistema foi iniciado no Render, solução adequada para o MVP. À medida que a plataforma cresceu, surgiram limitações práticas: instância hibernando em idle, sem suporte a armazenamento persistente de arquivos de mídia entre deploys, e necessidade de controle maior sobre a infraestrutura.",
         "A decisão de migrar para AWS não foi tomada por modismo técnico. Cada componente da migração resolveu um problema concreto: EC2 elimina a hibernação, RDS externaliza o banco com backups gerenciados, S3 persiste os arquivos de mídia entre redeploys, e Cloudflare fica na frente gerenciando DNS e TLS.",
         "O ângulo técnico deste caso: colocar em produção a pilha completa 'do DNS ao banco' (Cloudflare → Nginx → Gunicorn → Django → RDS) e entender o que quebra em cada camada."
       ]
@@ -205,7 +210,7 @@
     "result": {
       "heading": "Resultado",
       "paragraphs": [
-        "Plataforma com 800 questões em 13 disciplinas, operando em produção na AWS, com uma usuária em uso diário desde o deploy. ~3.171 linhas de testes automatizados com suite rápida graças ao MD5Hasher e SQLite em memória no ambiente de testes.",
+        "Utilizada na preparação de candidata aprovada no concurso público. A plataforma está em produção, com 98 capítulos e cerca de 800 questões, em infraestrutura AWS que administro.",
         "Migração Render → AWS concluída sem perda de dados. Infraestrutura com separação clara de responsabilidades: Cloudflare (DNS/TLS) → Nginx (proxy) → Gunicorn (WSGI) → Django → RDS (banco). Arquivos de mídia persistentes no S3. Security Group do RDS sem exposição à internet."
       ]
     },
@@ -220,10 +225,10 @@
       "text": "Migração incremental, uma camada de cada vez, com critério de aceitação antes de avançar, é a única forma de diagnosticar o que quebra sem colapsar tudo ao mesmo tempo. E segurança por design de rede (SG do RDS só aceitando o SG da EC2) é mais confiável do que segurança por senha: elimina a superfície de ataque antes de precisar de credencial."
     },
     "navigation": {
-      "back_label": "← Gestão de Açaí",
-      "back_url": "/casos/gestao-acai",
+      "back_label": "← Sistema de Gestão de Açaí",
+      "back_url": "/casos/gestao-acai.html",
       "next_label": "Automação e Web Scraping →",
-      "next_url": "/casos/automacao-scraping"
+      "next_url": "/casos/automacao-scraping.html"
     }
   },
   "en": {
@@ -231,17 +236,27 @@
     "name": "Nícia Track",
     "status": "IN PRODUCTION",
     "status_type": "on",
-    "period": "2025 – Present · study platform in daily use",
-    "role": "Built entirely by Paulo. Full migration from Render to AWS completed in production.",
+    "period": "2025 – Present",
+    "role": "I built the platform, migrated it to AWS and manage its production infrastructure.",
     "meta": {
       "title": "Nícia Track — Paulo Souza",
-      "description": "Question-based study platform: 800 questions, 13 subjects, ~3,171 lines of tests. Render → AWS EC2 + RDS + S3 migration."
+      "description": "Public-service exam study platform in production on AWS with 98 chapters and about 800 questions. Used by a candidate who passed the exam."
     },
     "links": [],
     "metrics": [
       {
-        "value": "800",
-        "label": "questions across 13 subjects",
+        "value": "Exam passed",
+        "label": "Used by a candidate who passed the public-service exam.",
+        "ref": ""
+      },
+      {
+        "value": "98",
+        "label": "study chapters",
+        "ref": ""
+      },
+      {
+        "value": "≈ 800",
+        "label": "questions",
         "ref": ""
       },
       {
@@ -253,11 +268,6 @@
         "value": "Render → AWS",
         "label": "production migration: EC2 + RDS + S3",
         "ref": ""
-      },
-      {
-        "value": "1 active user",
-        "label": "daily use, preparing for public-service exams and job selection",
-        "ref": ""
       }
     ],
     "stack": [
@@ -267,7 +277,7 @@
     "problem": {
       "heading": "The problem",
       "paragraphs": [
-        "Question-based study platform with real content and one active user, in daily use preparing for Brazilian public-service exams and job selection processes. The system was started on Render, adequate for the MVP. As the platform grew, practical limitations emerged: the instance hibernating when idle, no persistent media file storage between deploys, and the need for more control over the infrastructure.",
+        "I built the platform to support preparation for a Brazilian public-service exam. The system was started on Render, adequate for the MVP. As the platform grew, practical limitations emerged: the instance hibernating when idle, no persistent media file storage between deploys, and the need for more control over the infrastructure.",
         "The decision to migrate to AWS was not made out of technical trend-following. Each migration component solved a concrete problem: EC2 eliminates hibernation, RDS externalises the database with managed backups, S3 persists media files between redeploys, and Cloudflare sits in front handling DNS and TLS.",
         "The technical angle of this case: putting the full stack into production 'from DNS to database' (Cloudflare → Nginx → Gunicorn → Django → RDS) and understanding what breaks at each layer."
       ]
@@ -432,7 +442,7 @@
     "result": {
       "heading": "Result",
       "paragraphs": [
-        "Platform with 800 questions across 13 subjects, operating in production on AWS, with one user in daily use since deploy. ~3,171 lines of automated tests with a fast suite thanks to MD5Hasher and in-memory SQLite in the testing environment.",
+        "A candidate used the platform to prepare for a public-service exam and passed. The platform runs in production on AWS infrastructure I manage, with 98 chapters and about 800 questions.",
         "Render → AWS migration completed without data loss. Infrastructure with clear separation of responsibilities: Cloudflare (DNS/TLS) → Nginx (proxy) → Gunicorn (WSGI) → Django → RDS (database). Persistent media files on S3. RDS Security Group with no internet exposure."
       ]
     },
@@ -447,10 +457,10 @@
       "text": "Incremental migration, one layer at a time, with an acceptance criterion before moving forward, is the only way to diagnose what breaks without collapsing everything at once. And security by network design (RDS SG only accepting the EC2 SG) is more reliable than security by password: it eliminates the attack surface before needing a credential."
     },
     "navigation": {
-      "back_label": "← Açaí Management",
-      "back_url": "/en/cases/acai-management",
+      "back_label": "← Açaí Management System",
+      "back_url": "/en/cases/acai-management.html",
       "next_label": "Automation & Web Scraping →",
-      "next_url": "/en/cases/automation-scraping"
+      "next_url": "/en/cases/automation-scraping.html"
     }
   }
 }
